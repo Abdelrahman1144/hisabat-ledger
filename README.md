@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/icon.png" alt="Hisabat icon" width="96" height="96">
+
 ![hisabat-ledger](docs/banner.png)
 
 An Arabic customer debt ledger with a right-to-left interface. Your data stays on the phone.
@@ -8,7 +10,7 @@ An Arabic customer debt ledger with a right-to-left interface. Your data stays o
 
 ![release](https://img.shields.io/github/v/release/Abdelrahman1144/hisabat-ledger?color=2563eb&label=release) ![downloads](https://img.shields.io/github/downloads/Abdelrahman1144/hisabat-ledger/total?color=16a34a&label=downloads) ![platform](https://img.shields.io/badge/platform-Android-3ddc84?logo=android&logoColor=white) ![stars](https://img.shields.io/github/stars/Abdelrahman1144/hisabat-ledger?style=flat&color=eab308) ![language](https://img.shields.io/badge/language-AR%20%28RTL%29-e11d48) ![lock](https://img.shields.io/badge/lock-fingerprint-7c3aed) ![data](https://img.shields.io/badge/data-on%20phone%20only-0d9488)
 
-[✨ Features](#-features--المزايا) · [📊 Overview](#-overview--نظرة-عامة) · [📥 Install](#-install--التثبيت) · [🧩 Source](#-source--عن-المصدر)
+[✨ Features](#-features--المزايا) · [📊 Overview](#-overview--نظرة-عامة) · [📱 Screenshots](#-screenshots--لقطات-الشاشة) · [📥 Install](#-install--التثبيت) · [🧩 Source](#-source--عن-المصدر)
 
 </div>
 
@@ -26,6 +28,18 @@ An Arabic customer debt ledger with a right-to-left interface. Your data stays o
 ## 📊 Overview / نظرة عامة
 
 ![overview](docs/overview.png)
+
+## 📱 Screenshots / لقطات الشاشة
+
+The screenshots use sample names and amounts. / اللقطات تستخدم أسماء ومبالغ تجريبية.
+
+<div align="center">
+
+| Start / البداية | Customers / العملاء | Accounts menu / قائمة الحسابات | Statement / كشف الحساب |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/01-start-screen.png" width="200"> | <img src="docs/screenshots/02-customers-list.png" width="200"> | <img src="docs/screenshots/03-account-menu.png" width="200"> | <img src="docs/screenshots/04-customer-statement.png" width="200"> |
+
+</div>
 
 ## 📥 Install / التثبيت
 
