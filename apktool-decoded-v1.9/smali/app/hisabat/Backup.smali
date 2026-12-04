@@ -1,3 +1,7 @@
+# Copyright (c) 2026 Abdelrahman A. Saeed. All rights reserved.
+# Ownership marker: ABDO-OWN-hisabat-ledger-2026
+# Copying, modification or redistribution without the owner's personal
+# permission, marked with the ownership marker above, is not permitted.
 .class public Lapp/hisabat/Backup;
 .super Ljava/lang/Object;
 .source "Backup.java"
